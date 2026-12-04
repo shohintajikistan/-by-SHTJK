@@ -5,7 +5,7 @@
   },
   "source": "НБТ",
   "source_url": "https://nbt.tj/ru/kurs/kurs_kommer_bank.php",
-  "updated": "2026-12-04T09:09:11.335911+00:00",
+  "updated": "2026-12-04T17:53:49.327717+00:00",
   "currencies": [
     "USD",
     "EUR",
@@ -13,10 +13,10 @@
     "CNY"
   ],
   "official": {
-    "USD": 9.3231,
-    "EUR": 10.1044,
-    "CNY": 1.4001,
-    "RUB": 0.1123
+    "USD": 9.3086,
+    "EUR": 10.0607,
+    "RUB": 0.1119,
+    "CNY": 1.3955
   },
   "statistics": {
     "requested": 17,
@@ -32,60 +32,60 @@
       "bank": "Алиф Банк",
       "official_name": "OАО \"Алиф Банк\"",
       "interbank": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cash": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cards": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "npcdp": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Амонатбанк",
       "official_name": "ГУП СБ РТ \"Амонатбанк\"",
       "interbank": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.23,
+        "sell": 9.33
       },
       "cash": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.23,
+        "sell": 9.33
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.23,
+        "sell": 9.33
       },
       "cards": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.23,
+        "sell": 9.33
       },
       "npcdp": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.23,
+        "sell": 9.33
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
@@ -122,102 +122,102 @@
       "bank": "Банк Эсхата",
       "official_name": "ОАО \"Банк Эсхата\"",
       "interbank": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cash": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cards": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
       "npcdp": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.21,
+        "sell": 9.31
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "ФИНКА",
       "official_name": "ООО МДО \"ФИНКА\"",
       "interbank": {
-        "buy": 9.24,
-        "sell": 9.335
+        "buy": 9.25,
+        "sell": 9.35
       },
       "cash": {
-        "buy": 9.24,
-        "sell": 9.335
+        "buy": 9.25,
+        "sell": 9.35
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.24,
-        "sell": 9.335
+        "buy": 9.25,
+        "sell": 9.35
       },
       "cards": {
-        "buy": 9.24,
-        "sell": 9.335
+        "buy": 9.25,
+        "sell": 9.35
       },
       "npcdp": {
-        "buy": 9.24,
-        "sell": 9.335
+        "buy": 9.25,
+        "sell": 9.35
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Инвестиционно-Кредитный Банк Таджикистан",
       "official_name": "ЗАО \"Инвестиционно-Кредитный Банк Таджикистан\"",
       "interbank": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.23,
+        "sell": 9.33
       },
       "cash": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.23,
+        "sell": 9.33
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.23,
+        "sell": 9.33
       },
       "cards": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.23,
+        "sell": 9.33
       },
       "npcdp": {
-        "buy": 9.24,
-        "sell": 9.34
+        "buy": 9.23,
+        "sell": 9.33
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Актив Банк",
       "official_name": "ЗАО \"Актив Банк\"",
       "interbank": {
-        "buy": 9.23,
-        "sell": 9.34
+        "buy": 9.25,
+        "sell": 9.35
       },
       "cash": {
-        "buy": 9.23,
-        "sell": 9.34
+        "buy": 9.25,
+        "sell": 9.35
       },
       "cashless": {
         "buy": null,
@@ -228,14 +228,14 @@
         "sell": null
       },
       "cards": {
-        "buy": 9.23,
-        "sell": 9.34
+        "buy": 9.25,
+        "sell": 9.35
       },
       "npcdp": {
         "buy": null,
         "sell": null
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
@@ -265,79 +265,79 @@
         "buy": 9.23,
         "sell": 9.33
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Имон Интернешнл",
       "official_name": "ЗАО МДО \"Имон Интернешнл\"",
       "interbank": {
-        "buy": 9.25,
-        "sell": 9.33
+        "buy": 9.24,
+        "sell": 9.32
       },
       "cash": {
-        "buy": 9.25,
-        "sell": 9.33
+        "buy": 9.24,
+        "sell": 9.32
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.25,
+        "buy": 9.24,
         "sell": 9.33
       },
       "cards": {
-        "buy": 9.25,
-        "sell": 9.33
+        "buy": 9.24,
+        "sell": 9.32
       },
       "npcdp": {
-        "buy": 9.25,
-        "sell": 9.33
+        "buy": 9.24,
+        "sell": 9.32
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Международный банк Таджикистана",
       "official_name": "ЗАО \"Международный банк Таджикистана\"",
       "interbank": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cash": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.21,
+        "sell": 9.31
       },
       "cards": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.21,
+        "sell": 9.31
       },
       "npcdp": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.21,
+        "sell": 9.31
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Ориёнбанк",
       "official_name": "ОАО \"Ориёнбонк\"",
       "interbank": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.23,
+        "sell": 9.34
       },
       "cash": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.23,
+        "sell": 9.34
       },
       "cashless": {
         "buy": null,
@@ -348,14 +348,14 @@
         "sell": null
       },
       "cards": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.23,
+        "sell": 9.34
       },
       "npcdp": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.23,
+        "sell": 9.34
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
@@ -366,7 +366,7 @@
         "sell": null
       },
       "cash": {
-        "buy": 9.23,
+        "buy": 9.24,
         "sell": 9.34
       },
       "cashless": {
@@ -374,29 +374,29 @@
         "sell": null
       },
       "wallet": {
-        "buy": 9.23,
+        "buy": 9.24,
         "sell": 9.34
       },
       "cards": {
-        "buy": 9.23,
+        "buy": 9.24,
         "sell": 9.34
       },
       "npcdp": {
-        "buy": 9.23,
+        "buy": 9.24,
         "sell": 9.34
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Тавхидбанк",
       "official_name": "ОАО \"Тавхидбанк\"",
       "interbank": {
-        "buy": 9.24,
+        "buy": 9.27,
         "sell": 9.33
       },
       "cash": {
-        "buy": 9.24,
+        "buy": 9.27,
         "sell": 9.33
       },
       "cashless": {
@@ -404,60 +404,60 @@
         "sell": null
       },
       "wallet": {
-        "buy": 9.24,
+        "buy": 9.27,
         "sell": 9.33
       },
       "cards": {
-        "buy": 9.24,
+        "buy": 9.27,
         "sell": 9.33
       },
       "npcdp": {
-        "buy": 9.24,
+        "buy": 9.27,
         "sell": 9.33
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Спитамен Банк",
       "official_name": "ЗАО \"Спитамен Банк\"",
       "interbank": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.28,
+        "sell": 9.36
       },
       "cash": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.28,
+        "sell": 9.36
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.28,
+        "sell": 9.36
       },
       "cards": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.28,
+        "sell": 9.36
       },
       "npcdp": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.28,
+        "sell": 9.36
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
       "bank": "Фридом Банк Таджикистан",
       "official_name": "ЗАО \"Фридом Банк Таджикистан\"",
       "interbank": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.2,
+        "sell": 9.33
       },
       "cash": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.2,
+        "sell": 9.33
       },
       "cashless": {
         "buy": null,
@@ -468,14 +468,14 @@
         "sell": null
       },
       "cards": {
-        "buy": 9.22,
-        "sell": 9.32
+        "buy": 9.2,
+        "sell": 9.33
       },
       "npcdp": {
         "buy": null,
         "sell": null
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
@@ -505,7 +505,7 @@
         "buy": 9.2,
         "sell": 9.33
       },
-      "date": "01.12.2026 15:13",
+      "date": "04.12.2026 16:37",
       "available": true
     },
     {
