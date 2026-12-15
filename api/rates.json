@@ -5,7 +5,7 @@
   },
   "source": "НБТ",
   "source_url": "https://nbt.tj/ru/kurs/kurs_kommer_bank.php",
-  "updated": "2026-12-14T23:33:58.874859+00:00",
+  "updated": "2026-12-15T16:59:06.962033+00:00",
   "currencies": [
     "USD",
     "EUR",
@@ -13,10 +13,10 @@
     "CNY"
   ],
   "official": {
-    "USD": 9.283,
-    "EUR": 9.9876,
-    "RUB": 0.1116,
-    "CNY": 1.3862
+    "USD": 9.2793,
+    "EUR": 9.9632,
+    "RUB": 0.1115,
+    "CNY": 1.3846
   },
   "statistics": {
     "requested": 17,
