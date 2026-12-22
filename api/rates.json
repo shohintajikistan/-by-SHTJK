@@ -5,7 +5,7 @@
   },
   "source": "НБТ",
   "source_url": "https://nbt.tj/ru/kurs/kurs_kommer_bank.php",
-  "updated": "2026-12-22T07:58:18.424993+00:00",
+  "updated": "2026-12-22T15:33:06.393947+00:00",
   "currencies": [
     "USD",
     "EUR",
@@ -13,10 +13,10 @@
     "CNY"
   ],
   "official": {
-    "USD": 9.2703,
-    "EUR": 9.9285,
-    "RUB": 0.1115,
-    "CNY": 1.3816
+    "USD": 9.2524,
+    "EUR": 9.8964,
+    "RUB": 0.1118,
+    "CNY": 1.379
   },
   "statistics": {
     "requested": 17,
@@ -55,7 +55,7 @@
         "buy": 9.19,
         "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -85,7 +85,7 @@
         "buy": 9.2,
         "sell": 9.3
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -145,7 +145,7 @@
         "buy": 9.21,
         "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -153,11 +153,11 @@
       "official_name": "ООО МДО \"ФИНКА\"",
       "interbank": {
         "buy": 9.2,
-        "sell": 9.3
+        "sell": 9.29
       },
       "cash": {
         "buy": 9.2,
-        "sell": 9.3
+        "sell": 9.29
       },
       "cashless": {
         "buy": null,
@@ -165,47 +165,47 @@
       },
       "wallet": {
         "buy": 9.2,
-        "sell": 9.3
+        "sell": 9.29
       },
       "cards": {
         "buy": 9.2,
-        "sell": 9.3
+        "sell": 9.29
       },
       "npcdp": {
         "buy": 9.2,
-        "sell": 9.3
+        "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
       "bank": "Инвестиционно-Кредитный Банк Таджикистан",
       "official_name": "ЗАО \"Инвестиционно-Кредитный Банк Таджикистан\"",
       "interbank": {
-        "buy": 9.17,
-        "sell": 9.27
+        "buy": 9.19,
+        "sell": 9.29
       },
       "cash": {
-        "buy": 9.17,
-        "sell": 9.27
+        "buy": 9.19,
+        "sell": 9.29
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.17,
-        "sell": 9.27
+        "buy": 9.19,
+        "sell": 9.29
       },
       "cards": {
-        "buy": 9.17,
-        "sell": 9.27
+        "buy": 9.19,
+        "sell": 9.29
       },
       "npcdp": {
-        "buy": 9.17,
-        "sell": 9.27
+        "buy": 9.19,
+        "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -235,7 +235,7 @@
         "buy": null,
         "sell": null
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -265,7 +265,7 @@
         "buy": 9.19,
         "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -295,37 +295,37 @@
         "buy": 9.21,
         "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
       "bank": "Международный банк Таджикистана",
       "official_name": "ЗАО \"Международный банк Таджикистана\"",
       "interbank": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.19,
+        "sell": 9.29
       },
       "cash": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.19,
+        "sell": 9.29
       },
       "cashless": {
         "buy": null,
         "sell": null
       },
       "wallet": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.19,
+        "sell": 9.29
       },
       "cards": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.19,
+        "sell": 9.29
       },
       "npcdp": {
-        "buy": 9.2,
-        "sell": 9.3
+        "buy": 9.19,
+        "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -355,7 +355,7 @@
         "buy": 9.22,
         "sell": 9.33
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -385,7 +385,7 @@
         "buy": 9.2,
         "sell": 9.3
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -415,7 +415,7 @@
         "buy": 9.23,
         "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -445,7 +445,7 @@
         "buy": 9.21,
         "sell": 9.29
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -475,7 +475,7 @@
         "buy": null,
         "sell": null
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
@@ -495,17 +495,17 @@
       },
       "wallet": {
         "buy": 9.24,
-        "sell": 9.315
+        "sell": 9.3
       },
       "cards": {
         "buy": 9.24,
-        "sell": 9.315
+        "sell": 9.3
       },
       "npcdp": {
         "buy": 9.24,
-        "sell": 9.315
+        "sell": 9.3
       },
-      "date": "21.12.2026 08:33",
+      "date": "22.12.2026 11:31",
       "available": true
     },
     {
